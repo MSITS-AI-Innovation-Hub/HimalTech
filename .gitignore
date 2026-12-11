@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+.claude/
+apps/web/public/__e2e*
+demo/
